@@ -107,7 +107,7 @@ MAP/MAT/PET/Streamflow
 * extract_polygon_vertices.py: use searchcursor to loop through multi polygon feature and extract a set number of vertex coordinates. Coordinates and feature properties are then exported to a summary txt file. For use with MAP preprocessor. D:\Projects\NWS\Python\arcpy
 
 
-## Modu #les
+## Modules
 
 * calc_errors.py: calculates error statistics between two variables (obs and model) including: percent bias, mean absolute error, nash sutcliffe, root mean squared error, and correlation coefficient. D:\Projects\NWS\Python\modules & D:\Projects\NWS\Calibration_NWS\python\modules
 * conversions.py: D:\Projects\NWS\Python\modules common conversion calculations including:
